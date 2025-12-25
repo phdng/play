@@ -1,0 +1,76 @@
+public abstract class O9 {
+    public static final long A;
+    public static final long B;
+    public static final long C;
+    public static final long D;
+    public static final long E;
+    public static final long F;
+    public static final long G;
+    public static final long H;
+    public static final long I;
+    public static final long a;
+    public static final long b;
+    public static final long c;
+    public static final long d;
+    public static final long e;
+    public static final long f;
+    public static final long g;
+    public static final long h;
+    public static final long i;
+    public static final long j;
+    public static final long k;
+    public static final long l;
+    public static final long m;
+    public static final long n;
+    public static final long o;
+    public static final long p;
+    public static final long q;
+    public static final long r;
+    public static final long s;
+    public static final long t;
+    public static final long u;
+    public static final long v;
+    public static final long w;
+    public static final long x;
+    public static final long y;
+    public static final long z;
+
+    static {
+        O9.a = Kv.v;
+        O9.b = Kv.c;
+        O9.c = Kv.d;
+        O9.d = Kv.s;
+        O9.e = Kv.D;
+        O9.f = Kv.j;
+        O9.g = Kv.f;
+        O9.h = Kv.b;
+        O9.i = Kv.a;
+        O9.j = Kv.B;
+        O9.k = Kv.A;
+        O9.l = Kv.G;
+        O9.m = Kv.F;
+        O9.n = Kv.f;
+        O9.o = Kv.w;
+        O9.p = Kv.K;
+        O9.q = Kv.J;
+        O9.r = Kv.x;
+        O9.s = Kv.y;
+        O9.t = Kv.C;
+        O9.u = Kv.E;
+        O9.v = Kv.e;
+        O9.w = Kv.H;
+        O9.x = Kv.I;
+        O9.y = Kv.v;
+        O9.z = Kv.u;
+        O9.A = Kv.r;
+        O9.B = Kv.q;
+        O9.C = Kv.p;
+        O9.D = Kv.t;
+        O9.E = Kv.g;
+        O9.F = Kv.o;
+        O9.G = Kv.z;
+        O9.H = Kv.L;
+        O9.I = Kv.M;
+    }
+}
+
